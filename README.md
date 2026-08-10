@@ -77,19 +77,6 @@ I am currently focusing on **strengthening my ML fundamentals while learning Dev
 
 ---
 
-### 🚀 Projects
-
-- **GenAI Document Q&A System**  
-  Built a beginner-level RAG-based system using embeddings and LLM APIs  
-
-- **GenAI Learning Assistant**  
-  Developed a simple application for summaries and quizzes using LLMs  
-
-- **Churn Prediction Model**  
-  Created a machine learning model for customer retention analysis  
-
----
-
 ### 📚 Learning
 
 - Scaler AI/ML Program (Ongoing)  
