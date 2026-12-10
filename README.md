@@ -1,6 +1,6 @@
 # 👋 Hi, I'm Vanitha Gangala
 
-###  Data Science Intern | Aspiring AI/ML & DevOps Engineer
+###  Junior Data Scientist | Aspiring AI/ML & DevOps Engineer
 Machine Learning • Generative AI • Python | Learning MLOps • Cloud • CI/CD
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue?logo=linkedin&style=flat)]([https://www.linkedin.com/in/vanitha-g/])
