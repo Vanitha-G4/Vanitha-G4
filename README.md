@@ -9,7 +9,7 @@ Machine Learning • Generative AI • Python | Learning MLOps • Cloud • CI/
 
 ---
 
-I'm a **Data Science Intern and aspiring AI/ML & DevOps Engineer** with hands-on experience in building machine learning and beginner-level Generative AI projects. I enjoy working with data, developing Python-based solutions, and exploring how models can be deployed in real-world environments.
+I'm a ** junior Data Scientist and aspiring AI/ML & DevOps Engineer** with hands-on experience in building machine learning and beginner-level Generative AI projects. I enjoy working with data, developing Python-based solutions, and exploring how models can be deployed in real-world environments.
 
 I am currently focusing on **strengthening my ML fundamentals while learning DevOps practices like CI/CD, cloud, and model deployment (MLOps)** to bridge the gap between development and production.
 
